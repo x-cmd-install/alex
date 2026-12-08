@@ -1,49 +1,11 @@
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.4.0.1
-  origversion: 3.4.0.1-1+apertis0
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
-- repo: freebsd
-  srcname: devel/hs-alex
-  binname: hs-alex
-  visiblename: devel/hs-alex
-  version: 3.5.4.2
-  origversion: null
-  status: newest
-  summary: Tool for generating lexical analysers in Haskell
-  maintainers:
-    - haskell@freebsd.org
-  categories:
-    - devel
-- repo: aur
-  srcname: alex-git
-  binname: alex-git
-  visiblename: alex-git
-  version: 0.7.r0.g0000000
-  origversion: 0.7.r0.g0000000-1
-  status: rolling
-  summary: Android Logical Extractor - ADB-based mobile acquisition tool (git)
-  maintainers:
-    - 9m2pju@aur
-  licenses:
-    - GPL-3.0-or-later
-- repo: apertis_v2023
-  subrepo: v2023/development
+- repo: deepin_25
+  subrepo: main
   srcname: alex
   binnames:
     - alex
   visiblename: alex
   version: 3.2.5
-  origversion: 3.2.5-2apertis1
+  origversion: 3.2.5-2
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
@@ -51,48 +13,8 @@
     - iliastsi@debian.org
     - louis@bettens.info
     - nomeata@debian.org
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.5.4.0
-  origversion: 3.5.4.0-2.fc45
-  status: outdated
-  summary: Tool for generating lexical analysers in Haskell
-  licenses:
-    - BSD-3-Clause
   categories:
-    - Unspecified
-- repo: apertis_v2024
-  subrepo: v2024/development
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.2.7.1
-  origversion: 3.2.7.1-3+apertis0
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.2.7.1
-  origversion: 3.2.7.1-3+apertis0
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
+    - haskell
 - repo: alpine_3_18
   subrepo: community
   srcname: alex
@@ -270,6 +192,49 @@
   version: 3.5.4.0
   origversion: 3.5.4.0-r1
   status: outdated
+  summary: Lexical analyser generator for Haskell (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - BSD-3-Clause
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: alex
+  binnames:
+    - alex
+  visiblename: alex
+  version: 3.2.5
+  origversion: 3.2.5-2
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - iliastsi@debian.org
+    - louis@bettens.info
+    - nomeata@debian.org
+  categories:
+    - haskell
+- repo: alpine_3_25
+  subrepo: community
+  srcname: alex
+  binname: alex
+  visiblename: alex
+  version: 3.5.4.2
+  origversion: 3.5.4.2-r0
+  status: newest
+  summary: Lexical analyser generator for Haskell
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: alex
+  binname: alex-doc
+  visiblename: alex-doc
+  version: 3.5.4.2
+  origversion: 3.5.4.2-r0
+  status: newest
   summary: Lexical analyser generator for Haskell (documentation)
   maintainers:
     - fallback-mnt-alpine@repology
@@ -332,6 +297,63 @@
     - BSD-3-Clause
   categories:
     - Development/Haskell
+- repo: apertis_v2023
+  subrepo: v2023/development
+  srcname: alex
+  binnames:
+    - alex
+  visiblename: alex
+  version: 3.2.5
+  origversion: 3.2.5-2apertis1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - iliastsi@debian.org
+    - louis@bettens.info
+    - nomeata@debian.org
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: alex
+  binnames:
+    - alex
+  visiblename: alex
+  version: 3.2.7.1
+  origversion: 3.2.7.1-3+apertis0
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - iliastsi@debian.org
+    - louis@bettens.info
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: alex
+  binnames:
+    - alex
+  visiblename: alex
+  version: 3.2.7.1
+  origversion: 3.2.7.1-3+apertis0
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - iliastsi@debian.org
+    - louis@bettens.info
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: alex
+  binnames:
+    - alex
+  visiblename: alex
+  version: 3.4.0.1
+  origversion: 3.4.0.1-1+apertis0
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - iliastsi@debian.org
+    - louis@bettens.info
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: alex
@@ -357,23 +379,18 @@
   summary: Lexical analyser generator for Haskell
   licenses:
     - BSD-3-Clause
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.2.5
-  origversion: 3.2.5-2
-  status: outdated
+- repo: aur
+  srcname: alex-git
+  binname: alex-git
+  visiblename: alex-git
+  version: 0.7.r0.g0000000
+  origversion: 0.7.r0.g0000000-1
+  status: rolling
+  summary: Android Logical Extractor - ADB-based mobile acquisition tool (git)
   maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
-    - nomeata@debian.org
-  categories:
-    - haskell
+    - 9m2pju@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: debian_12
   subrepo: bookworm/main
   srcname: alex
@@ -412,30 +429,15 @@
   binnames:
     - alex
   visiblename: alex
-  version: 3.5.4.0
-  origversion: 3.5.4.0-1
-  status: outdated
+  version: 3.5.4.2
+  origversion: 3.5.4.2-1
+  status: newest
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
     - clint@debian.org
     - iliastsi@debian.org
     - louis@bettens.info
-  categories:
-    - haskell
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.5.4.0
-  origversion: 3.5.4.0-1
-  status: legacy
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
+    - swt@techie.net
   categories:
     - haskell
 - repo: debian_unstable
@@ -456,23 +458,6 @@
   categories:
     - haskell
 - repo: deepin_23
-  subrepo: main
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.2.5
-  origversion: 3.2.5-2
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
-    - nomeata@debian.org
-  categories:
-    - haskell
-- repo: deepin_25
   subrepo: main
   srcname: alex
   binnames:
@@ -587,6 +572,14 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-haskell
+- repo: gnuguix
+  srcname: ghc-alex
+  binname: ghc-alex
+  visiblename: ghc-alex
+  version: 3.5.4.0
+  origversion: null
+  status: outdated
+  summary: Tool for generating lexical analysers in Haskell
 - repo: fedora_40
   subrepo: release
   srcname: alex
@@ -673,6 +666,32 @@
     - BSD-3-Clause
   categories:
     - Unspecified
+- repo: fedora_rawhide
+  subrepo: development
+  srcname: alex
+  binnames:
+    - alex
+  visiblename: alex
+  version: 3.5.4.0
+  origversion: 3.5.4.0-2.fc45
+  status: outdated
+  summary: Tool for generating lexical analysers in Haskell
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: freebsd
+  srcname: devel/hs-alex
+  binname: hs-alex
+  visiblename: devel/hs-alex
+  version: 3.5.4.2
+  origversion: null
+  status: newest
+  summary: Tool for generating lexical analysers in Haskell
+  maintainers:
+    - haskell@freebsd.org
+  categories:
+    - devel
 - repo: gentoo
   srcname: dev-haskell/alex
   visiblename: dev-haskell/alex
@@ -719,14 +738,6 @@
   version: 3.2.6
   origversion: null
   status: legacy
-  summary: Tool for generating lexical analysers in Haskell
-- repo: gnuguix
-  srcname: ghc-alex
-  binname: ghc-alex
-  visiblename: ghc-alex
-  version: 3.5.4.0
-  origversion: null
-  status: outdated
   summary: Tool for generating lexical analysers in Haskell
 - repo: gobolinux
   srcname: Alex
@@ -914,6 +925,17 @@
   categories:
     - haskellPackages
 - repo: nix_stable_24_11
+  srcname: alex
+  visiblename: alex
+  version: 3.4.0.1
+  origversion: null
+  status: legacy
+  summary: Alex is a tool for generating lexical analysers in Haskell
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_24_11
   srcname: haskellPackages.alex
   visiblename: alex
   version: 3.4.0.1
@@ -926,17 +948,6 @@
     - BSD-3-Clause
   categories:
     - haskellPackages
-- repo: nix_stable_24_11
-  srcname: alex
-  visiblename: alex
-  version: 3.4.0.1
-  origversion: null
-  status: legacy
-  summary: Alex is a tool for generating lexical analysers in Haskell
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - BSD-3-Clause
 - repo: nix_stable_24_11
   srcname: haskellPackages.alex_3_5_1_0
   visiblename: alex
@@ -951,7 +962,7 @@
   categories:
     - haskellPackages
 - repo: nix_stable_25_05
-  srcname: haskellPackages.alex
+  srcname: alex
   visiblename: alex
   version: 3.5.3.0
   origversion: null
@@ -961,10 +972,8 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
-  categories:
-    - haskellPackages
 - repo: nix_stable_25_05
-  srcname: alex
+  srcname: haskellPackages.alex
   visiblename: alex
   version: 3.5.3.0
   origversion: null
@@ -974,6 +983,8 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
+  categories:
+    - haskellPackages
 - repo: nix_stable_25_11
   srcname: alex
   visiblename: alex
@@ -999,7 +1010,7 @@
   categories:
     - haskellPackages
 - repo: nix_stable_26_05
-  srcname: haskellPackages.alex
+  srcname: alex
   visiblename: alex
   version: 3.5.4.2
   origversion: null
@@ -1009,20 +1020,7 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
-  categories:
-    - haskellPackages
 - repo: nix_stable_26_05
-  srcname: alex
-  visiblename: alex
-  version: 3.5.4.2
-  origversion: null
-  status: newest
-  summary: Alex is a tool for generating lexical analysers in Haskell
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_26_11
   srcname: haskellPackages.alex
   visiblename: alex
   version: 3.5.4.2
@@ -1046,6 +1044,19 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: haskellPackages.alex
+  visiblename: alex
+  version: 3.5.4.2
+  origversion: null
+  status: newest
+  summary: Alex is a tool for generating lexical analysers in Haskell
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - haskellPackages
 - repo: nix_unstable
   srcname: haskellPackages.alex
   visiblename: alex
@@ -1156,7 +1167,7 @@
   categories:
     - haskell
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: alex
   binnames:
     - alex
@@ -1172,7 +1183,7 @@
   categories:
     - haskell
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: alex
   binnames:
     - alex
@@ -1521,22 +1532,6 @@
     - universe/devel
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: alex
-  binnames:
-    - alex
-  visiblename: alex
-  version: 3.5.4.0
-  origversion: 3.5.4.0-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - iliastsi@debian.org
-    - louis@bettens.info
-  categories:
-    - universe/devel
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: alex
   binnames:
     - alex
