@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,113 · **Forks**: 216 · **Open issues**: 166 · **Contributors**: 42
+- **Stars**: 5,114 · **Forks**: 216 · **Open issues**: 166 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -57,29 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last720d | 2024-12-25 | 0 | 0 | 2 | 3 | 1 | 0 |
-
-## Distribution status
-
-Reported by **115** distros on [repology.org](https://repology.org/project/alex). **33** are ✅ on the latest upstream release, **71** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.4.2` | ✅ latest |
-| Debian 14 | `3.5.4.2` | ✅ latest |
-| Debian 13 | `3.4.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.4.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.3.0.0` | ⚠️ outdated |
-| Arch | `3.5.4.2` | ✅ latest |
-| Fedora rawhide | `3.5.4.0` | ⚠️ outdated |
-| Nix unstable | `3.5.4.2` | ✅ latest |
-| Alpine edge | `3.5.4.2` | ✅ latest |
-| openSUSE Tumbleweed | `3.5.4.2` | ✅ latest |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last720d | 2024-12-26 | 0 | 0 | 2 | 3 | 1 | 0 |
 
 ## Improve this data
 
@@ -90,4 +73,4 @@ Install metadata for alex lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:11:06Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:32:34Z._
